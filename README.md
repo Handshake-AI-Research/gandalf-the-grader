@@ -1,4 +1,6 @@
-# Gandalf the Grader [![Build Status](https://github.com/Handshake-AI-Research/gandalf-the-grader/actions/workflows/ci.yml/badge.svg)](https://github.com/Handshake-AI-Research/gandalf-the-grader/actions/workflows/ci.yml) [![Coverage](https://codecov.io/gh/Handshake-AI-Research/gandalf-the-grader/branch/main/graph/badge.svg)](https://app.codecov.io/gh/Handshake-AI-Research/gandalf-the-grader) [![PyPI](https://img.shields.io/pypi/v/gandalf-the-grader.svg)](https://pypi.org/pypi/gandalf-the-grader/) [![PyPI - Python version](https://img.shields.io/pypi/pyversions/gandalf-the-grader.svg)](https://pypi.org/pypi/gandalf-the-grader/)
+# Gandalf the Grader
+
+[![arXiv](https://img.shields.io/badge/arXiv-2611.22841-b31b1b.svg?logo=arXiv)](https://arxiv.org/abs/2611.22841) [![Build Status](https://github.com/Handshake-AI-Research/gandalf-the-grader/actions/workflows/ci.yml/badge.svg)](https://github.com/Handshake-AI-Research/gandalf-the-grader/actions/workflows/ci.yml) [![Coverage](https://codecov.io/gh/Handshake-AI-Research/gandalf-the-grader/branch/main/graph/badge.svg)](https://app.codecov.io/gh/Handshake-AI-Research/gandalf-the-grader) [![PyPI](https://img.shields.io/pypi/v/gandalf-the-grader.svg)](https://pypi.org/pypi/gandalf-the-grader/) [![PyPI - Python version](https://img.shields.io/pypi/pyversions/gandalf-the-grader.svg)](https://pypi.org/pypi/gandalf-the-grader/)
 
 ### Your verifier is probably the bottleneck. We built one that isn't.
 
@@ -195,6 +197,19 @@ The `reward` in `reward.json` is `clip(0, 1, raw_score / sum_of_positive_weights
 
 - **Try the benchmark environment.** [BankerToolBench on Hugging Face](https://huggingface.co/datasets/handshake-ai-research/bankertoolbench) is the public RL environment that Gandalf was originally evaluated against. Clone it, run rollouts, and grade them with Gandalf.
 - **Adapt Gandalf to a new rollout environment.** Edit [`examples/quickstart/grader.toml`](examples/quickstart/grader.toml) to point at your workspace, trajectory, and rubric. See the [Configuration](#configuration) and [Custom Judge Prompt](#custom-judge-prompt) sections for the full reference, including domain-specific judge guidance.
+
+## Citation
+
+```bibtex
+@inproceedings{ducker2026gandalf,
+    title = {Verifying Agents in Rubric-Graded Environments},
+    author = {Markus D\"ucker and Vaibhav Kumar and Yi Liu and Ronak Chaudhary and Andreas Plesner and Francisco Guzm\'an and Anish Athalye},
+    booktitle = {Proceedings of the 40th Conference on Neural Information Processing Systems~(NeurIPS)},
+    year = 2026,
+    month = dec,
+    address = {Sydney, Australia},
+}
+```
 
 ## License
 
