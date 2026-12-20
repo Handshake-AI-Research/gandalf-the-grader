@@ -771,9 +771,11 @@ def main() -> None:
     gateway_error = get_terminal_gateway_error(results)
     reward, raw_score = write_info(config, results, llm_usage, errored_count, gateway_error)
 
-    if gateway_error is not None:
+    if gateway_error is not None or final_errored:
         with contextlib.suppress(FileNotFoundError):
             os.unlink(os.path.join(config.output_dir, "reward.json"))
+
+    if gateway_error is not None:
         print(  # noqa: T201
             f"\nERROR: The selected gateway failed ({gateway_error.reason}).",
             file=sys.stderr,
