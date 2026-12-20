@@ -1003,6 +1003,8 @@ class TestRetryLogic:
 
         output_dir = str(tmp_path / "output")
         os.makedirs(output_dir, exist_ok=True)
+        # A previous successful run used the same output directory.
+        (tmp_path / "output" / "reward.json").write_text('{"reward": 1}')
 
         mock_config.return_value = GraderConfig(
             instructions="test",
